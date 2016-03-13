@@ -37,6 +37,14 @@ server.listen(3000,function(){
 
 就类似于上面这样咯；
 
+socket.emit  向连接中的客户端发送消息或者数据；
+客户端需要做的就是监听该数据名:
+```javascript
+socket.on('news', function(data){
+  console.log(data);
+})
+```
+
 参考资料：
 http://socket.io/docs/
 https://www.zhihu.com/question/20215561
